@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>PoolRide — Privacy Policy</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; background: #F8F8F8; color: #1A2744; }
+    .header { background: #F5C400; padding: 40px 24px 28px; }
+    .logo { font-size: 32px; font-weight: 900; }
+    .logo span { color: #1AAD8E; }
+    .logo-sub { font-size: 14px; color: #1A2744; opacity: 0.7; margin-top: 4px; }
+    .page-title { font-size: 22px; font-weight: 800; color: #1A2744; margin-top: 16px; }
+    .updated { font-size: 13px; color: #1A2744; opacity: 0.6; margin-top: 4px; }
+    .content { max-width: 800px; margin: 0 auto; padding: 32px 24px 60px; }
+    .section { background: white; border-radius: 16px; padding: 24px; margin-bottom: 16px; box-shadow: 0 2px 8px rgba(0,0,0,0.06); }
+    h2 { font-size: 17px; font-weight: 800; color: #1A2744; margin-bottom: 12px; }
+    p { font-size: 14px; color: #555; line-height: 1.7; margin-bottom: 10px; }
+    ul { padding-left: 20px; margin-bottom: 10px; }
+    li { font-size: 14px; color: #555; line-height: 1.7; margin-bottom: 6px; }
+    .footer { text-align: center; padding: 24px; font-size: 12px; color: #AAA; }
+    .contact { background: #E8F8F3; border-radius: 12px; padding: 16px; margin-top: 8px; font-size: 13px; color: #1AAD8E; }
+    .highlight { background: #FFF8E8; border-radius: 10px; padding: 14px; font-size: 13px; color: #BA7517; margin-bottom: 10px; border-left: 3px solid #F5C400; }
+  </style>
+</head>
+<body>
+
+<div class="header">
+  <div class="logo">Pool<span>Ride</span></div>
+  <div class="logo-sub">Share the Ride. Save More. Go Further.</div>
+  <div class="page-title">Privacy Policy</div>
+  <div class="updated">Last updated: May 3, 2026</div>
+</div>
+
+<div class="content">
+
+  <div class="section">
+    <h2>🔐 Our Commitment to Privacy</h2>
+    <p>At PoolRide, we take your privacy seriously. This Privacy Policy explains how we collect, use, store, and protect your personal information when you use our app.</p>
+    <div class="highlight">We never sell your personal data to third parties. Your data is used only to provide and improve the PoolRide service.</div>
+  </div>
+
+  <div class="section">
+    <h2>📋 Information We Collect</h2>
+    <p><strong>Account Information:</strong></p>
+    <ul>
+      <li>Full name</li>
+      <li>Mobile phone number (for OTP verification)</li>
+      <li>Profile photo (optional)</li>
+      <li>Email address (optional)</li>
+    </ul>
+    <p><strong>Ride Information:</strong></p>
+    <ul>
+      <li>Pickup and drop locations</li>
+      <li>Ride history and preferences</li>
+      <li>Fare and payment details</li>
+      <li>Ratings and reviews</li>
+    </ul>
+    <p><strong>Device & Technical Information:</strong></p>
+    <ul>
+      <li>Device type and operating system</li>
+      <li>Push notification token</li>
+      <li>App version</li>
+    </ul>
+    <p><strong>Location Information:</strong></p>
+    <ul>
+      <li>Real-time GPS location (only during active rides)</li>
+      <li>Pickup and destination addresses</li>
+    </ul>
+    <p><strong>Verification Documents (Drivers only):</strong></p>
+    <ul>
+      <li>Aadhaar card (front and back)</li>
+      <li>Driving license</li>
+      <li>Vehicle RC</li>
+      <li>Selfie photo</li>
+    </ul>
+  </div>
+
+  <div class="section">
+    <h2>🎯 How We Use Your Information</h2>
+    <ul>
+      <li>To verify your identity via Firebase Phone Authentication</li>
+      <li>To connect drivers and passengers for ride sharing</li>
+      <li>To process payments via Razorpay</li>
+      <li>To send ride updates and notifications via Expo Push</li>
+      <li>To provide customer support</li>
+      <li>To improve app features and user experience</li>
+      <li>To detect and prevent fraud or abuse</li>
+      <li>To verify driver identity and vehicle documents</li>
+    </ul>
+  </div>
+
+  <div class="section">
+    <h2>🔗 Third-Party Services</h2>
+    <p>PoolRide uses the following trusted third-party services:</p>
+    <ul>
+      <li><strong>Firebase (Google)</strong> — Phone OTP authentication and real-time database</li>
+      <li><strong>Razorpay</strong> — Secure payment processing</li>
+      <li><strong>Google Maps</strong> — Location, routing and geocoding</li>
+      <li><strong>Cloudflare R2</strong> — Secure document and image storage</li>
+      <li><strong>Expo Push Notifications</strong> — App notifications</li>
+      <li><strong>Twilio</strong> — Voice calls between users</li>
+      <li><strong>MSG91</strong> — SMS alerts for SOS emergencies</li>
+    </ul>
+    <p>Each third-party service has its own privacy policy governing the use of your data.</p>
+  </div>
+
+  <div class="section">
+    <h2>📍 Location Data</h2>
+    <ul>
+      <li>Location is accessed only when the app is in use during an active ride.</li>
+      <li>Live location is shared with your matched ride partner during the ride.</li>
+      <li>Location data is not stored permanently after the ride ends.</li>
+      <li>You can disable location access in your phone settings (this will limit app functionality).</li>
+    </ul>
+  </div>
+
+  <div class="section">
+    <h2>🗄️ Data Storage & Security</h2>
+    <ul>
+      <li>Your data is stored securely on Supabase PostgreSQL servers in Mumbai (ap-south-1).</li>
+      <li>Documents are stored encrypted on Cloudflare R2.</li>
+      <li>All API communications use HTTPS encryption.</li>
+      <li>Passwords are never stored — we use OTP-based authentication only.</li>
+      <li>Access to your data is restricted to authorized PoolRide staff only.</li>
+    </ul>
+  </div>
+
+  <div class="section">
+    <h2>👤 Your Rights</h2>
+    <ul>
+      <li><strong>Access</strong> — You can view your profile data in the app at any time.</li>
+      <li><strong>Update</strong> — You can update your name, email and photo in Profile settings.</li>
+      <li><strong>Delete</strong> — You can request account deletion by contacting us.</li>
+      <li><strong>Withdraw Consent</strong> — You can uninstall the app and stop using our service at any time.</li>
+    </ul>
+  </div>
+
+  <div class="section">
+    <h2>👶 Children's Privacy</h2>
+    <p>PoolRide is not intended for users under 18 years of age. We do not knowingly collect personal information from children. If you believe a child has provided us with personal information, please contact us immediately.</p>
+  </div>
+
+  <div class="section">
+    <h2>🔔 Push Notifications</h2>
+    <p>We send push notifications for ride updates, requests, and important alerts. You can disable notifications in your device settings, but this may affect your ride experience.</p>
+  </div>
+
+  <div class="section">
+    <h2>📝 Changes to This Policy</h2>
+    <p>We may update this Privacy Policy from time to time. We will notify you of any significant changes through the app. Continued use of PoolRide after changes means you accept the updated policy.</p>
+  </div>
+
+  <div class="section">
+    <h2>📧 Contact Us</h2>
+    <p>For any privacy-related questions or to request data deletion:</p>
+    <div class="contact">
+      📧 privacy@poolride.in<br/>
+      📧 support@poolride.in<br/>
+      📍 Hyderabad, Telangana, India
+    </div>
+  </div>
+
+</div>
+
+<div class="footer">© 2026 PoolRide. All rights reserved.</div>
+
+</body>
+</html>
